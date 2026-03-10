@@ -19,7 +19,7 @@ env/
 # Environment variables
 .env
 
-# Data files (optional - remove if you want dataset in repo)
+# Data files
 data/raw/
 data/processed/
 
